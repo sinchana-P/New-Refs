@@ -1,0 +1,166 @@
+{
+  "id": "SIPnbEROsdDvuqNmEJlPF",
+  "name": "New Workflow 1",
+  "workflowName": "New Workflow 1",
+  "itemType": "workflow",
+  "appId": "wfmtBhqEtBxbokNKIpHTF",
+  "folderId": "hFsqUacSgYSbXcFLxwuUF",
+  "type": "ORCHESTRATION",
+  "version": "0.0.1",
+  "steps": [
+    {
+      "id": "qlGDzmklwqIxgikPVNdgd",
+      "stepName": "End",
+      "stepType": "END",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityType": "END",
+        "activityName": "End",
+        "activityGroup": "Common",
+        "name": "End",
+        "sourceSchemas": [
+          "eqhOzOGgJXkomiZnBwhrD",
+          "WofibvXDBtRuYSjmUnGXk"
+        ]
+      },
+      "activityCluster": []
+    },
+    {
+      "id": "WofibvXDBtRuYSjmUnGXk",
+      "stepName": "RESTService",
+      "stepType": "EVENT_SOURCE",
+      "icon": "",
+      "indicator": "",
+      "description": "This resource is for HTTP Server",
+      "deletable": true,
+      "config": {
+        "name": "RESTService",
+        "description": "",
+        "path": "",
+        "method": [
+          "GET"
+        ],
+        "allowedMediaTypes": [
+          "application/json"
+        ],
+        "headers": [],
+        "queryParams": [],
+        "pathParams": [],
+        "output": "",
+        "activityType": "EVENT_SOURCE",
+        "activityGroup": "HTTP",
+        "activityName": "RESTService",
+        "showHttpFormSelectionPanel": true,
+        "sourceSchemas": []
+      },
+      "activityCluster": []
+    },
+    {
+      "id": "eqhOzOGgJXkomiZnBwhrD",
+      "stepName": "Lookup",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "Lookup",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Lookup",
+        "description": "",
+        "lookupTable": "lt:{\"id\":\"wtpEtANGPMVwDyCHvseQj\",\"name\":\"ABCD-123kk\"}",
+        "workflowLoader": "wf:{\"id\":\"\",\"name\":\"\"}",
+        "sourceSchemas": [
+          "WofibvXDBtRuYSjmUnGXk"
+        ],
+        "config.name": "Lookup"
+      },
+      "activityCluster": []
+    }
+  ],
+  "transitions": [
+    {
+      "id": "LDfnSFPsLuGCCLlQkRxxg",
+      "from": "WofibvXDBtRuYSjmUnGXk",
+      "to": "eqhOzOGgJXkomiZnBwhrD",
+      "handleMap": {
+        "source": "WofibvXDBtRuYSjmUnGXk_1",
+        "target": "eqhOzOGgJXkomiZnBwhrD_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "MSFtKfdEENhdVkYMElOrP",
+      "from": "eqhOzOGgJXkomiZnBwhrD",
+      "to": "qlGDzmklwqIxgikPVNdgd",
+      "handleMap": {
+        "source": "eqhOzOGgJXkomiZnBwhrD_2",
+        "target": "qlGDzmklwqIxgikPVNdgd_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    }
+  ],
+  "diagram": {
+    "qlGDzmklwqIxgikPVNdgd": {
+      "x": 512,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "qlGDzmklwqIxgikPVNdgd_1"
+        }
+      ],
+      "sourcePosition": null,
+      "targetPosition": "left"
+    },
+    "WofibvXDBtRuYSjmUnGXk": {
+      "x": 16,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "WofibvXDBtRuYSjmUnGXk_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
+    },
+    "eqhOzOGgJXkomiZnBwhrD": {
+      "x": 240,
+      "y": 48,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "eqhOzOGgJXkomiZnBwhrD_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "eqhOzOGgJXkomiZnBwhrD_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    }
+  },
+  "mappings": {},
+  "notes": [],
+  "config": {
+    "name": "New Workflow"
+  }
+}

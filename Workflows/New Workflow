@@ -4,7 +4,7 @@
   "workflowName": "New Workflow",
   "itemType": "workflow",
   "appId": "wfmtBhqEtBxbokNKIpHTF",
-  "folderId": "WrjjkZExoPEiMggzREiJG",
+  "folderId": "hFsqUacSgYSbXcFLxwuUF",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -73,7 +73,7 @@
         "activityType": "SIMPLE",
         "name": "Lookup",
         "description": "",
-        "lookupTable": "lt:{\"id\":\"wtpEtANGPMVwDyCHvseQj\",\"name\":\"ABCD\"}",
+        "lookupTable": "lt:{\"id\":\"wtpEtANGPMVwDyCHvseQj\",\"name\":\"ABCD-123kk\"}",
         "workflowLoader": "wf:{\"id\":\"\",\"name\":\"\"}",
         "config.name": "Lookup",
         "sourceSchemas": [
